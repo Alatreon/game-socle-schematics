@@ -1,0 +1,25 @@
+
+# Outputs
+src/**/*.js
+src/**/*.js.map
+src/**/*.d.ts
+
+# IDEs
+.idea/
+jsconfig.json
+.vscode/
+
+# Misc
+*.log
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# OS files.
+**/.DS_Store
+.DS_Store
+Thumbs.db
+
+# Ne pas ignorer les fichiers dans files/
+!src/game-socle-schematics/files/**/*.js
+!src/game-socle-schematics/files/**/*.ts

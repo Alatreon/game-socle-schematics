@@ -1,0 +1,49 @@
+{
+    "$schema": "http://json-schema.org/schema",
+    "$id": "GameSocleSchematics",
+    "title": "Game Socle Generator",
+    "type": "object",
+    "properties": {
+        "name": {
+            "type": "string",
+            "description": "Le nom du projet (dossier)",
+            "$default": {
+                "$source": "argv",
+                "index": 0
+            },
+            "x-prompt": "Quel est le nom du projet ?"
+        },
+        "appTitle": {
+            "type": "string",
+            "description": "Le titre de l'application (affiché dans le menu)",
+            "x-prompt": "Quel est le titre de l'application ?"
+        },
+        "defaultLanguage": {
+            "type": "string",
+            "description": "La langue par défaut",
+            "default": "fr",
+            "enum": [
+                "fr",
+                "en"
+            ],
+            "x-prompt": {
+                "message": "Quelle est la langue par défaut ?",
+                "type": "list",
+                "items": [
+                    {
+                        "value": "fr",
+                        "label": "Français"
+                    },
+                    {
+                        "value": "en",
+                        "label": "English"
+                    }
+                ]
+            }
+        }
+    },
+    "required": [
+        "name",
+        "appTitle"
+    ]
+}

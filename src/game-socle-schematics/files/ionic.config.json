@@ -1,0 +1,7 @@
+{
+  "name": "<%= dasherize(name) %>",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "angular"
+}

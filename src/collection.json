@@ -1,0 +1,10 @@
+{
+  "$schema": "../node_modules/@angular-devkit/schematics/collection-schema.json",
+  "schematics": {
+    "game-socle-schematics": {
+      "description": "Génère un nouveau projet de jeu basé sur game-socle",
+      "factory": "./game-socle-schematics/index#gameSocleSchematics",
+      "schema": "./game-socle-schematics/schema.json"
+    }
+  }
+}
